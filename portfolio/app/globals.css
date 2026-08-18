@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+:root {
+  --background: #070709;
+  --surface: #0d0d12;
+  --surface-raised: #12121a;
+
+  --foreground: #f5f5f5;
+  --muted: #85858f;
+
+  --pink: #ff00ff;
+  --purple: #8338ec;
+  --cyan: #00e5ff;
+  --green: #00ff9c;
+  --yellow: #ffe600;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-raised: var(--surface-raised);
+
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+
+  --color-neon-pink: var(--pink);
+  --color-neon-purple: var(--purple);
+  --color-neon-cyan: var(--cyan);
+  --color-neon-green: var(--green);
+  --color-neon-yellow: var(--yellow);
+
+  --font-sans: var(--font-space-grotesk);
+  --font-mono: var(--font-jetbrains-mono);
+  --font-pixel: var(--font-press-start-2p);
+}
+
+@keyframes jenga-glitch-a {
+  0%,
+  91%,
+  100% {
+    transform: translate3d(0, 0, 0);
+    opacity: 0;
+  }
+
+  92% {
+    transform: translate3d(-6px, 1px, 0);
+    opacity: 0.8;
+  }
+
+  93% {
+    transform: translate3d(8px, -1px, 0);
+    opacity: 0.45;
+  }
+
+  94% {
+    transform: translate3d(-3px, 0, 0);
+    opacity: 0.7;
+  }
+
+  95% {
+    transform: translate3d(0, 0, 0);
+    opacity: 0;
+  }
+}
+
+@keyframes jenga-glitch-b {
+  0%,
+  94%,
+  100% {
+    transform: translate3d(0, 0, 0);
+    opacity: 0;
+  }
+
+  95% {
+    transform: translate3d(7px, 0, 0);
+    opacity: 0.7;
+  }
+
+  96% {
+    transform: translate3d(-9px, 1px, 0);
+    opacity: 0.4;
+  }
+
+  97% {
+    transform: translate3d(3px, -1px, 0);
+    opacity: 0.6;
+  }
+
+  98% {
+    transform: translate3d(0, 0, 0);
+    opacity: 0;
+  }
+}
+
+@keyframes jenga-scan {
+  from {
+    background-position-y: 0;
+  }
+
+  to {
+    background-position-y: 8px;
+  }
+}

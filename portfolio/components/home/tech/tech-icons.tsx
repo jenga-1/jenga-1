@@ -1,0 +1,33 @@
+import {
+  SiAstro,
+  SiCss,
+  SiDocker,
+  SiGit,
+  SiHtml5,
+  SiJavascript,
+  SiNestjs,
+  SiNextdotjs,
+  SiNodedotjs,
+  SiPostgresql,
+  SiPrisma,
+  SiReact,
+  SiTailwindcss,
+  SiTypescript,
+} from "react-icons/si";
+
+export const TECH_ICONS = {
+  html5: SiHtml5,
+  css3: SiCss,
+  javascript: SiJavascript,
+  typescript: SiTypescript,
+  react: SiReact,
+  nextjs: SiNextdotjs,
+  tailwindcss: SiTailwindcss,
+  astro: SiAstro,
+  nestjs: SiNestjs,
+  nodejs: SiNodedotjs,
+  postgresql: SiPostgresql,
+  prisma: SiPrisma,
+  docker: SiDocker,
+  git: SiGit,
+} as const;
