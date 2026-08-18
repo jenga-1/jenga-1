@@ -116,7 +116,7 @@ SYSTEM READY_
 <img src="https://img.shields.io/badge/GitHub-JENGA--1-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-<a href="https://github.com/jenga-1">
+<a href="https://jenga-1.vercel.app">
 <img src="https://img.shields.io/badge/PORTFOLIO-ENTER-FF00FF?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 
